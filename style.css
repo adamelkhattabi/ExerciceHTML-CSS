@@ -1,0 +1,351 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background: #f3f6fc;
+    font-family: Arial, sans-serif;
+    color: #172544;
+    padding: 30px;
+}
+
+
+/* EXERCICE-1 *//* EXERCICE-1 *//* EXERCICE-1 *//* EXERCICE-1 *//* EXERCICE-1 */
+/* EXERCICE-1 *//* EXERCICE-1 *//* EXERCICE-1 *//* EXERCICE-1 *//* EXERCICE-1 */
+
+h1{
+    text-align: center;
+    color: #17366e;
+}
+
+h2{
+    color: #2057b7;
+    margin-top: 0;
+}
+
+.note{ 
+    color: #53627b;
+    font-size: 14px;
+}
+
+.exo {
+    background-color: white;
+    padding: 22px;
+    border: 1px solid #dce3ef;
+    border-radius: 12px;
+    margin: 35px auto;
+    max-width: 950px;
+}
+
+.site-header {
+    background-color: #205ac4;
+    color: white;
+    padding: 22px 24px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+}
+
+.site{
+    display: inline-block;
+    font-size: 25px;
+    font-weight: bold;
+    width: 48%;
+}
+
+.site-nav{
+    display: inline-block;
+    text-align: right;
+    width: 50%;
+}
+
+.hero{
+    height: 260px;
+    padding: 55px 24px;
+    background: linear-gradient(110deg, #eaf2ff, #c9ddff);
+}
+
+h3 {
+    font-size: 28px;
+    margin: 0 0 15px;
+}
+
+.primary-btn{
+    color: white;
+    background-color: #205ac4;
+    padding: 13px 24px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-top: 10px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+
+/* EXERCICE 2 *//* EXERCICE 2 *//* EXERCICE 2 *//* EXERCICE 2 */
+/* EXERCICE 2 *//* EXERCICE 2 *//* EXERCICE 2 *//* EXERCICE 2 */
+
+.product-card {
+    border: 1px solid #d9e0eb;
+    border-radius: 8px;
+    margin: 15px auto;
+    padding: 12px;
+    width: 310px;
+    box-shadow: 0 3px 12px #00000012;
+
+
+}
+.product-picture{
+    background: linear-gradient(145deg, #dce7fa, #f8faff);
+    font-size: 55px;
+    border-radius: 8px;
+    text-align: center;
+    height: 165px;
+    padding-top: 48px;
+}
+
+.product-card h3{
+    font-size: 21px;
+    padding: 12px 8px 5px;
+    margin-bottom: 0;
+}
+
+.price {
+    color: #205ac4;
+    margin: 0 8px;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+.product-desc {
+    margin: 8px;
+}
+
+.card-btn{
+    display: block;
+    text-decoration: none;
+    color: white;
+    background-color: #205ac4;
+    padding: 12px;
+    border-radius: 6px;
+    margin:12px 8px 3px;
+    text-align: center;
+    
+}
+
+/* Exercice 3 *//* Exercice 3 *//* Exercice 3 *//* Exercice 3 */
+/* Exercice 3 *//* Exercice 3 *//* Exercice 3 *//* Exercice 3 */
+
+.about-photo{
+    background: linear-gradient(135deg, #d8e4ee, #a8b9c9);
+    border-radius: 8px;
+    font-size: 42px;
+    text-align: center;
+    height: 235px;
+    padding-top: 95px;
+    width: 42%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.about-text {
+    display: inline-block;
+    width: 55%;
+    padding: 15px 25px;
+    vertical-align: middle;
+}
+
+.social {
+    border-top: 1px solid #d9e0eb;
+    margin-top: 28px;
+    padding-top: 18px;
+    letter-spacing: 20px;
+    font-size: 20px;
+    text-align: center;
+    color: #3961b8;
+}
+
+/* Exercice4 *//* Exercice4 *//* Exercice4 *//* Exercice4 */
+/* Exercice4 *//* Exercice4 *//* Exercice4 *//* Exercice4 */
+
+.contact-box {
+    max-width: 470px;
+    margin: auto;
+    border: 1px solid #dce2ed;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+
+
+.contact-form {
+    padding: 18px;
+}
+
+label{
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 0 6px;
+}
+
+input, 
+textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 14px;
+    border: 1px solid #c7d1e0;
+    border-radius: 5px;
+    padding: 10px;
+    font: inherit;
+}
+button{
+    background: #205ac4;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 12px;
+    border: 0;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+    cursor: pointer;
+}
+
+
+
+/* Exercice 4 new *//* Exercice 4 new *//* Exercice 4 new *//* Exercice 4 new */
+/* Exercice 4 new *//* Exercice 4 new *//* Exercice 4 new *//* Exercice 4 new */
+
+.contact {
+    margin: auto;
+    max-width: 470px;
+    border: 1px solid #dce2ed;
+    border-radius: 10px;
+    box-shadow:  0 3px 10px #00000012;
+    overflow: hidden;
+
+}
+
+
+.contact-title {
+    background-color: #172b50;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 15px 20px;
+}
+
+.contact-form textarea{
+    height: 85px;
+    resize: vertical;
+}
+
+/* Exerice 5 *//* Exerice 5 *//* Exerice 5 */
+/* Exerice 5 *//* Exerice 5 *//* Exerice 5 */
+
+.features h2{
+    text-align: center;
+}
+
+.features-cards{
+    display: flex;
+    justify-content: center;
+
+}
+
+.feature-icon {
+    border-radius: 50%;
+    background-color: #dce9ff;
+    color: #205ac4;
+    height: 75px;
+    width: 75px;
+    font-size: 32px;
+    margin: 0 auto 12px;
+    padding-top: 18px;
+    text-align: center;
+  
+}
+
+.feature{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-right: 1px solid #e0e5ed;
+    padding: 15px;
+    min-height: 190px;
+}
+
+.feature:last-child {
+    border-right: none;
+}
+
+.feature h3{
+    font-size: 22px;
+}
+.feature p{
+    margin: 0;
+}
+
+/* Exercice 6 *//* Exercice 6 *//* Exercice 6 */
+/* Exercice 6 *//* Exercice 6 *//* Exercice 6 */
+
+.header {
+    background-color: #172b50;
+    color: white;
+    padding: 17px 20px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu a{
+    text-decoration: none;
+    color: white;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.main__hero {
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(110deg, #eaf2ff, #c9ddff);
+    padding: 45px 25px;
+    gap: 284px;
+}
+
+.hero-img{
+    font-size: 140px;
+}
+
+.hero-desc h2 {
+    color: #172544;
+    font-size: 26px;
+}
+
+.hero-bottom{
+    background-color: #eaf1ff;
+    display: flex;
+    justify-content: center;
+    padding: 8px 5px;
+}
+.card {
+    border-right: 1px solid #d5deee;
+    padding: 8px 54px;
+    text-align: center;
+}
+.card:last-child{
+    border-right: none;
+}

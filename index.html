@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Correction Exercices</title>
+</head>
+<body>
+    <h1>Corrections – Exercices HTML & CSS</h1>
+    <p class="note" style="text-align: center;">Solutions réalisées sans Flexbox ni CSS Grid. Les images sont remplacées par des illustrations simples pour garder le fichier autonome.</p>
+    <section class="exo">
+        <h2>Exercice 1 – Page simple</h2>
+        <header class="site-header">
+            <div class="site">Mon Site</div>
+            <nav class="site-nav">
+                <a href="#">Accueil</a>
+                <a href="#">À propos</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+        <div class="hero">
+            <h3>Bienvenue sur mon site !</h3>
+            <p>Découvrez nos services et restez connectés.</p>
+            <a class="primary-btn" href="#">En savoir plus</a>
+        </div>
+        <p class="note">À retenir : padding pour l'espace intérieur, margin pour l'espace extérieur, et inline-block pour placer le logo et le menu sur une même ligne.</p>
+    </section>
+
+    <section class="exo">
+        <h2>Exercice 2 – Carte produit</h2>
+        <div class="product-card">
+            <div class="product-picture">
+                👟
+            </div>
+            <h3>Baskets Classiques</h3>
+            <p class="price">499DH</p>
+            <p class="product-desc">Confort et style au quotidien.</p>
+            <a href="#" class="card-btn">🛒 Ajouter au panier</a>
+        </div>
+        <p class="note">À retenir : width fixe pour la carte, border-radius pour les coins arrondis et box-shadow pour l'ombre.</p>
+    </section>
+
+    <section class="exo">
+        <h2>Exercice 3 – Section À propos</h2>
+        <div class="about-card">
+            <div class="about-photo">💻</div>
+            <div class="about-text">
+                <h2>À propos de nous</h2>
+                <p>Nous sommes une équipe passionnée par la technologie et l'innovation. Notre objectif est de vous offrir la meilleure expérience web.</p>
+                <div class="social">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </div>
+            <p class="note">À retenir : inline-block permet de placer deux blocs côte à côte. vertical-align: middle aide à aligner leur contenu verticalement.</p>
+        </div>
+    </section>
+
+    
+
+    <section class="exo">
+        <h2>Exercice 4 – Formulaire de contact</h2>
+        <div class="contact">
+            <div class="contact-title">
+                ✉ Contactez-nous
+            </div>
+            <form action="https://formspree.io/f/xljnwpok" class="contact-form" method="POST">
+                <label for="name">Nom complet</label>
+                <input type="text" placeholder="Votre nom" id="nom">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="votre@email.com">
+                <label for="message">Message</label>
+                <textarea name="message" placeholder="Votre message..." id="message"></textarea>
+                <button type="submit">➤ Envoyer</button>
+            </form>
+        </div>
+        <p class="note">À retenir : les labels et champs sont en display: block pour s'afficher les uns sous les autres. width: 100% occupe toute la largeur disponible.</p>
+
+    </section>
+
+    <section class="exo">
+        <h2>Exercice 5 – Liste de fonctionnalités</h2>
+
+        <div class="features">
+            <h2>Nos Avantages</h2>
+            <div class="features-cards">
+
+                <div class="feature">
+                    <div class="feature-icon">ϟ</div>
+                    <h3>Rapidité</h3>
+                    <p>Un service rapide et efficace</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">✓</div>
+                    <h3>Sécurité</h3>
+                    <p>Vos données sont en sécurité.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">☏</div>
+                    <h3>Support</h3>
+                    <p>Une équipe à votre écoute.</p>
+                </div>
+
+            </div>
+        </div>
+        <p class="note">À retenir : les trois colonnes sont créées avec Flexbox.</p>
+    </section>
+
+    <section class="exo">
+        <h2>Exercice 6 – Page d'accueil complète</h2>
+        <div class="main">
+            <div class="header">
+                <div class="navbar">
+                    <div class="logo">
+                        Logo
+                    </div>
+                    <div class="menu">
+                        <a href="#">Accueil</a>
+                        <a href="#">Services</a>
+                        <a href="#">À propos</a>
+                        <a href="#">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="main__hero">
+                <div class="hero-desc">
+                    <h2>Construisons ensemble le web de demain</h2>
+                    <p>Apprenez, créez, innovez avec nous.</p>
+                    <a href="#" class="primary-btn">Commencer</a>
+                </div>
+                <div class="hero-img">💻</div>
+            </div>
+            <div class="hero-bottom">
+                <div class="card">
+                    <strong>★ Qualité</strong>
+                    <p>Un contenu de qualité</p>
+                </div>
+                <div class="card">
+                    <strong>♥ Passion</strong>
+                    <p>Une vraie passion</p>
+                </div>
+                <div class="card">
+                    <strong>♟ Communauté</strong>
+                    <p>Une grande communauté</p>
+                </div>
+            </div>
+        </div>
+        <p class="note">À retenir : cette page réutilise les notions précédentes. Les éléments côte à côte sont positionnés avec flex.</p>
+    </section>
+</body>
+</html>
